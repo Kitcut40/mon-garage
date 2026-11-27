@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e4e79">
+  <meta name="description" content="Carnet d'entretien de la famille : voitures et motos, vidanges, distribution, contrôle technique, rappels et sauvegarde.">
+  <title>Mon Garage</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button class="icon-btn" id="backBtn" aria-label="Retour" hidden>←</button>
+    <h1 id="title">Mon Garage</h1>
+    <span id="topActions"></span>
+  </header>
+
+  <main id="view" aria-live="polite">
+    <div class="empty"><div class="e">🚗</div><p class="muted">Chargement…</p></div>
+  </main>
+
+  <button class="fab" id="fab" hidden></button>
+
+  <nav class="bottomnav" id="bottomnav">
+    <a href="#/" data-nav="home"><span class="ico">🏠</span>Garage</a>
+    <a href="#/todo" data-nav="todo"><span class="ico">🔔</span>À faire<span class="nav-badge" id="todoBadge" hidden></span></a>
+    <a href="#/stats" data-nav="stats"><span class="ico">💶</span>Dépenses</a>
+    <a href="#/settings" data-nav="settings"><span class="ico">💾</span>Sauvegarde</a>
+  </nav>
+
+  <div id="sheetRoot"></div>
+  <input type="file" id="filePicker" hidden>
+
+  <noscript>Cette application a besoin de JavaScript pour fonctionner.</noscript>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
